@@ -14,7 +14,8 @@ import java.util.Optional;
 
 @RestController
 @RequestMapping("/api/trainings")
-@CrossOrigin(origins = "http://localhost:3000") // IMPORTANT: Ensure this matches your React app's port
+@CrossOrigin(origins = {"http://localhost:3000", "https://notification-engine.netlify.app"}, allowedHeaders = "*")
+
 public class TrainingController {
 
     @Autowired
