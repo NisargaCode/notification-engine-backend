@@ -14,7 +14,7 @@ import java.util.Optional;
 
 @RestController
 @RequestMapping("/api/trainings")
-@CrossOrigin(origins = {"http://localhost:3000", "https://notification-engine.netlify.app"}, allowedHeaders = "*")
+@CrossOrigin(origins = {"http://localhost:3000", "https://notification-enigine.netlify.app"}, allowedHeaders = "*")
 
 public class TrainingController {
 
